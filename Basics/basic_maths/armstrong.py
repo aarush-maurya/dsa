@@ -9,3 +9,4 @@ def is_armstrong(num: int):
         digit_power_sum += digit ** (len(digits))
 
     return digit_power_sum == num
+    
